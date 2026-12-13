@@ -1,6 +1,8 @@
 # Final-Project
 An interactive visualization of sorting algorithms studied in CISC 121
 
+Demo Video Link: https://www.kapwing.com/w/Ma45mt0doE
+
 <strong>Description: </strong>
 
 This program is a visual and interactive demonstration of 3 of the sorting algorithms covered in CISC 121. The user is given the description of a sorting algorithm (bubble, insertion and selection) and follows the instructions to sort a randomly generated list. The sorting is done by clicking on a widget in the list or the holder tile and then another tile which changes the value of the second tile to that of the first one. This is designed to emulate the way a computer sorts a list.

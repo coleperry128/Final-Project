@@ -153,7 +153,7 @@ sortexplan.pack(side="top", anchor="center", expand=True)
 # Creating the instructions text
 ttk.Label(base, text="Learn how quadratic sorting algorithms work by doing them! " \
 "Click on one of the tiles above (including the hold tile) and then click another one to turn the second tile into the first." \
-" Follow the description of the sorting algorithm above and sort the list, then click next algorithm to try a different method.", font=("Arial", 12, "bold"), wraplength=600, justify="center").pack(side="top", anchor="center", expand=True, pady=10)
+" Follow the description of the sorting algorithm above and sort the list in ascending order, then click next algorithm to try a different method.", font=("Arial", 12, "bold"), wraplength=600, justify="center").pack(side="top", anchor="center", expand=True, pady=10)
 
 # Creating button 1
 btnquit = ttk.Button(base, text="Quit", command=view.destroy)
